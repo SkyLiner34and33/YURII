@@ -1,0 +1,6 @@
+{
+  "name": "Viktoriya Kokolska — Consulenza Internazionale",
+  "description": "Consulenza internazionale tra Italia e Ucraina a Brescia e online: assistenza fiscale (730, ISEE), traduzioni, titoli di studio, immigrazione, previdenza e lavoro in 4 lingue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
